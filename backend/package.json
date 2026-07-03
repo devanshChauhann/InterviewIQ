@@ -1,0 +1,37 @@
+{
+  "name": "mockinterview-backend",
+  "version": "1.0.0",
+  "description": "Backend API skeleton for the AI Mock Interview platform.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "health": "node -e \"fetch('http://localhost:5000/api/health').then(r=>r.json()).then(console.log)\""
+  },
+  "keywords": [
+    "mock-interview",
+    "ai",
+    "backend",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.1.1",
+    "openai": "^6.42.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.2.0",
+    "nodemon": "^3.1.9"
+  }
+}
